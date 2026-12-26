@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" fill="none">
+  <defs>
+    <linearGradient id="contour" x1="65" y1="90" x2="450" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4E999"/>
+      <stop offset=".52" stop-color="#DDD06A"/>
+      <stop offset="1" stop-color="#A79746"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#contour)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45" opacity=".95">
+    <path d="M500 42C408 91 294 105 207 158C135 202 84 267 104 326C122 379 178 400 231 379C285 357 322 309 323 263C324 215 289 181 251 184C216 186 195 214 203 244C211 275 243 290 272 278"/>
+    <path d="M104 326C78 359 71 403 91 438C112 475 153 492 197 497"/>
+    <path d="M323 263C369 224 425 198 487 183"/>
+  </g>
+</svg>
